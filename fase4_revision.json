@@ -1,0 +1,1291 @@
+{
+ "flora": {
+  "0": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "Todas las partes de la planta son venenosas; el género Solandra contiene alcaloides tropánicos como atropina e hiosciamina.",
+    "texto_en": "All parts of the plant are poisonous; the genus Solandra contains tropane alkaloids such as atropine and hyoscyamine.",
+    "fuente": "https://en.wikipedia.org/wiki/Solandra_maxima"
+   },
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Sus grandes flores en forma de copa dorada miden de 15 a 24 cm de largo.",
+    "texto_en": "Its large golden cup-shaped flowers are 15 to 24 cm long.",
+    "fuente": "https://en.wikipedia.org/wiki/Solandra_maxima"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Sus flores atraen murciélagos que las polinizan.",
+    "texto_en": "Its flowers attract bats, which pollinate them.",
+    "fuente": "https://en.wikipedia.org/wiki/Solandra_maxima"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "1": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Cultivares como 'Boulevard', 'Squarrosa' y 'Plumosa' fueron seleccionados por conservar el follaje juvenil, suave y plumoso.",
+    "texto_en": "Cultivars such as 'Boulevard', 'Squarrosa' and 'Plumosa' were selected to keep their soft, feathery juvenile foliage.",
+    "fuente": "https://en.wikipedia.org/wiki/Chamaecyparis_pisifera"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "2": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es el único miembro de su género.",
+    "texto_en": "It is the only member of its genus.",
+    "fuente": "https://en.wikipedia.org/wiki/Platycladus"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "3": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es pariente cercana de la planta del té (Camellia sinensis).",
+    "texto_en": "It is a close relative of the tea plant (Camellia sinensis).",
+    "fuente": "https://en.wikipedia.org/wiki/Camellia"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "4": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "El contacto con la savia, las hojas, los tallos y la cáscara puede causar dermatitis en personas sensibles, sobre todo en quienes reaccionan a la hiedra venenosa.",
+    "texto_en": "Contact with the sap, leaves, stems and peel can cause dermatitis in sensitive people, especially those who react to poison ivy.",
+    "fuente": "https://en.wikipedia.org/wiki/Mango"
+   },
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "El mango es el árbol nacional de Bangladés y su fruto es la fruta nacional de India, Pakistán y Filipinas.",
+    "texto_en": "The mango is the national tree of Bangladesh, and its fruit is the national fruit of India, Pakistan and the Philippines.",
+    "fuente": "https://en.wikipedia.org/wiki/Mango"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "5": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "Hojas, corteza, cáscara y semilla contienen persina, dañina para muchos animales como aves, caballos, conejos, cabras, ganado, perros y gatos.",
+    "texto_en": "Leaves, bark, skin and pit contain persin, which is harmful to many animals, including birds, horses, rabbits, goats, cattle, dogs and cats.",
+    "fuente": "https://en.wikipedia.org/wiki/Avocado"
+   },
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Algunos autores proponen que su gran semilla era dispersada por megafauna hoy extinta, como gonfoterios y perezosos gigantes.",
+    "texto_en": "Some authors propose that its large seed was dispersed by now-extinct megafauna such as gomphotheres and ground sloths.",
+    "fuente": "https://en.wikipedia.org/wiki/Avocado"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Se ha observado a agutíes y osos de anteojos comiendo aguacates.",
+    "texto_en": "Agoutis and spectacled bears have been observed eating avocados.",
+    "fuente": "https://en.wikipedia.org/wiki/Avocado"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "6": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es un híbrido triploide entre lima y limón, y sus frutos no tienen semillas.",
+    "texto_en": "It is a triploid hybrid of Key lime and lemon, and its fruits are seedless.",
+    "fuente": "https://en.wikipedia.org/wiki/Persian_lime"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "7": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Sus formas columnares son el árbol de cementerio por excelencia en Europa y el mundo musulmán; también se le llama 'ciprés toscano'.",
+    "texto_en": "Its columnar forms are the classic cemetery tree in Europe and the Muslim world; it is also called 'Tuscan cypress'.",
+    "fuente": "https://en.wikipedia.org/wiki/Cupressus_sempervirens"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "8": {
+   "toxicidad": {
+    "veredicto": "ok",
+    "texto": "Toda la planta es muy tóxica por sus glucósidos cardiacos, como la oleandrina.",
+    "texto_en": "The whole plant is highly toxic because of its cardiac glycosides, such as oleandrin.",
+    "fuente": "https://en.wikipedia.org/wiki/Nerium"
+   },
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es la flor oficial de Hiroshima, por haber sido la primera en florecer tras la bomba atómica de 1945.",
+    "texto_en": "It is the official flower of Hiroshima, having been the first to bloom after the 1945 atomic bombing.",
+    "fuente": "https://en.wikipedia.org/wiki/Nerium"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "9": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "Contiene más de 66 alcaloides, como la coronaridina y la tabersonina.",
+    "texto_en": "It contains more than 66 alkaloids, such as coronaridine and tabersonine.",
+    "fuente": "https://en.wikipedia.org/wiki/Tabernaemontana_divaricata"
+   },
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Se cultivan formas de flor sencilla y de flor doble, ambas blancas.",
+    "texto_en": "Both single- and double-flowered forms are grown, both white.",
+    "fuente": "https://en.wikipedia.org/wiki/Tabernaemontana_divaricata"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "10": {
+   "toxicidad": {
+    "veredicto": "ok",
+    "texto": "Es tóxica para perros, gatos y caballos (brunfelsamidina): puede causar temblores, convulsiones y vómito.",
+    "texto_en": "It is toxic to dogs, cats and horses (brunfelsamidine): it can cause tremors, seizures and vomiting.",
+    "fuente": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/yesterday-today-tomorrow"
+   },
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Sus flores abren moradas y pasan a lila y luego a blanco, de ahí el nombre 'ayer, hoy y mañana'.",
+    "texto_en": "Its flowers open purple, then turn lavender and then white, hence the name 'yesterday, today and tomorrow'.",
+    "fuente": "https://en.wikipedia.org/wiki/Brunfelsia_pauciflora"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "11": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Sus botones florales contienen agua y en Fiyi los niños los usan como pistolas de agua.",
+    "texto_en": "Its flower buds hold water, and children in Fiji use them as water pistols.",
+    "fuente": "https://en.wikipedia.org/wiki/Spathodea"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "En jardines neotropicales su néctar atrae colibríes, y aves que excavan huecos, como los barbudos, anidan en su madera blanda.",
+    "texto_en": "In Neotropical gardens its nectar attracts hummingbirds, and hole-nesting birds such as barbets nest in its soft wood.",
+    "fuente": "https://en.wikipedia.org/wiki/Spathodea"
+   },
+   "invasora": {
+    "veredicto": "ok",
+    "texto": "Sí: está nominada entre las '100 peores especies invasoras del mundo' y es invasora en zonas tropicales como Hawái.",
+    "texto_en": "Yes: it has been nominated among the '100 of the World's Worst' invasive species and is invasive in tropical areas such as Hawaii.",
+    "fuente": "https://www.iucngisd.org/gisd/speciesname/Spathodea+campanulata"
+   }
+  },
+  "12": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Pertenece a la misma familia que la caoba y el cedro (Meliaceae).",
+    "texto_en": "It belongs to the same family as mahogany and Spanish cedar (Meliaceae).",
+    "fuente": "https://powo.science.kew.org/results?q=Guarea%20guidonia"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "13": {
+   "toxicidad": {
+    "veredicto": "ok",
+    "texto": "Contiene cristales de oxalato de calcio que irritan la boca y la piel.",
+    "texto_en": "It contains calcium oxalate crystals that irritate the mouth and skin.",
+    "fuente": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/split-leaf-philodendron"
+   },
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Durante los dos días de floración su inflorescencia se calienta a unos 34 °C (con picos de hasta 46 °C) para dispersar su aroma y atraer escarabajos.",
+    "texto_en": "During its two days of flowering its inflorescence heats up to about 34 °C (peaks up to 46 °C) to spread its scent and attract beetles.",
+    "fuente": "https://en.wikipedia.org/wiki/Philodendron_bipinnatifidum"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "La polinizan escarabajos de los géneros Erioscelis y Cyclocephala.",
+    "texto_en": "It is pollinated by beetles of the genera Erioscelis and Cyclocephala.",
+    "fuente": "https://en.wikipedia.org/wiki/Philodendron_bipinnatifidum"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "14": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Sus flores diminutas y amarillas se usan tradicionalmente en China para perfumar el té.",
+    "texto_en": "Its tiny yellow flowers are traditionally used in China to scent tea.",
+    "fuente": "https://uses.plantnet-project.org/en/Aglaia_odorata"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "15": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Sus flores, de un rosa intenso o rojo, crecen en racimos.",
+    "texto_en": "Its bright pink or red flowers grow in clusters.",
+    "fuente": "https://en.wikipedia.org/wiki/Syzygium_malaccense"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "16": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "En 2019 fue separada del género Tibouchina en el nuevo género Andesanthus, cuyo nombre alude a los Andes.",
+    "texto_en": "In 2019 it was moved from Tibouchina into the new genus Andesanthus, named after the Andes.",
+    "fuente": "https://en.wikipedia.org/wiki/Andesanthus"
+   },
+   "fauna_asociada": {
+    "veredicto": "ok",
+    "texto": "Abejas que hacen polinización por vibración, típica de las melastomatáceas.",
+    "texto_en": "Bees that perform buzz pollination, typical of the melastome family.",
+    "fuente": "https://en.wikipedia.org/wiki/Buzz_pollination"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "17": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Como otros guamos, fija nitrógeno y se usa como sombrío de café.",
+    "texto_en": "Like other Inga trees, it fixes nitrogen and is used as shade for coffee.",
+    "fuente": "https://en.wikipedia.org/wiki/Inga"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Las flores del género Inga son visitadas por colibríes de día y por polillas esfinge y murciélagos de noche.",
+    "texto_en": "Inga flowers are visited by hummingbirds by day and by hawkmoths and bats at night.",
+    "fuente": "https://ri.conicet.gov.ar/handle/11336/9769"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "18": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es pariente cercano del marañón (Anacardium occidentale), del mismo género.",
+    "texto_en": "It is a close relative of the cashew (Anacardium occidentale), in the same genus.",
+    "fuente": "https://en.wikipedia.org/wiki/Anacardium_excelsum"
+   },
+   "fauna_asociada": {
+    "veredicto": "ok",
+    "texto": "Murciélagos frugívoros recogen sus frutos y los llevan a sus comederos.",
+    "texto_en": "Fruit bats pick its fruits and carry them to their feeding places.",
+    "fuente": "https://en.wikipedia.org/wiki/Anacardium_excelsum"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "19": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Su madera aromática se usa para fabricar humidores de tabaco; desde 2020 las poblaciones neotropicales del género Cedrela están en el Apéndice II de CITES.",
+    "texto_en": "Its aromatic wood is used to make cigar humidors; since 2020 Neotropical populations of the genus Cedrela have been listed in CITES Appendix II.",
+    "fuente": "https://cites.org/sites/default/files/eng/cop/18/prop/E-CoP18-Prop-57.pdf"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "ok",
+    "texto": "No en Colombia, donde es nativa; fuera de su área es invasora, por ejemplo en Galápagos.",
+    "texto_en": "Not in Colombia, where it is native; outside its range it is invasive, for example in the Galápagos.",
+    "fuente": "https://www.iucngisd.org/gisd/speciesname/Cedrela+odorata"
+   }
+  },
+  "20": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Crece muy rápido (hasta 3 m por año) y florece cuando ya ha perdido todas sus hojas.",
+    "texto_en": "It grows very fast (up to 3 m a year) and flowers after it has shed all its leaves.",
+    "fuente": "https://en.wikipedia.org/wiki/Schizolobium_parahyba"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Sus flores son visitadas sobre todo por abejas, como Centris y abejorros carpinteros (Xylocopa).",
+    "texto_en": "Its flowers are visited mainly by bees, such as Centris and carpenter bees (Xylocopa).",
+    "fuente": "https://en.wikipedia.org/wiki/Schizolobium_parahyba"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "21": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "Todas las partes del árbol contienen un látex blanco y pegajoso.",
+    "texto_en": "All parts of the tree contain a sticky white latex.",
+    "fuente": "https://en.wikipedia.org/wiki/Breadfruit"
+   },
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Llevarlo de Tahití al Caribe era la misión del HMS Bounty, que fracasó; William Bligh lo logró en un segundo viaje en 1791.",
+    "texto_en": "Bringing it from Tahiti to the Caribbean was the HMS Bounty's mission, which failed; William Bligh succeeded on a second voyage in 1791.",
+    "fuente": "https://en.wikipedia.org/wiki/Breadfruit"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Sus flores son polinizadas principalmente por murciélagos frugívoros.",
+    "texto_en": "Its flowers are pollinated mainly by fruit bats.",
+    "fuente": "https://en.wikipedia.org/wiki/Breadfruit"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "22": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "El 'cepillo' rojo está formado por estambres, no por pétalos.",
+    "texto_en": "The red 'brush' is made of stamens, not petals.",
+    "fuente": "https://en.wikipedia.org/wiki/Callistemon"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "23": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Sus semillas se comen crudas o tostadas y saben a castaña; el 'árbol del dinero' de tronco trenzado que se vende en macetas suele ser la especie emparentada Pachira glabra.",
+    "texto_en": "Its seeds are eaten raw or roasted and taste like chestnuts; the braided 'money tree' sold in pots is usually the related Pachira glabra.",
+    "fuente": "https://en.wikipedia.org/wiki/Pachira_aquatica"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Por la forma de sus grandes flores se cree que la polinizan murciélagos.",
+    "texto_en": "The shape of its large flowers suggests it is pollinated by bats.",
+    "fuente": "https://en.wikipedia.org/wiki/Pachira_aquatica"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "24": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Las flores de Ixora se usan comúnmente en el culto hindú.",
+    "texto_en": "Ixora flowers are commonly used in Hindu worship.",
+    "fuente": "https://en.wikipedia.org/wiki/Ixora"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "25": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es una palma ornamental muy plantada; los ejemplares adultos toleran heladas leves.",
+    "texto_en": "It is a widely planted ornamental palm; mature plants tolerate light frosts.",
+    "fuente": "https://www.iucngisd.org/gisd/speciesname/Archontophoenix+cunninghamiana"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "ok",
+    "texto": "Sí: tiene ficha en la GISD como invasora en Brasil y Nueva Zelanda.",
+    "texto_en": "Yes: the GISD lists it as invasive in Brazil and New Zealand.",
+    "fuente": "https://www.iucngisd.org/gisd/speciesname/Archontophoenix+cunninghamiana"
+   }
+  },
+  "26": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es endémica de la isla Norfolk (Australia); fuera de ella se planta como ornamental por su forma geométrica.",
+    "texto_en": "It is endemic to Norfolk Island (Australia); elsewhere it is planted as an ornamental for its geometric shape.",
+    "fuente": "https://en.wikipedia.org/wiki/Araucaria_heterophylla"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "27": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "En sitios arqueológicos de Perú hay evidencia de su cultivo desde hacia el 2500 a. C.",
+    "texto_en": "Archaeological sites in Peru show evidence of its cultivation as early as 2500 BCE.",
+    "fuente": "https://en.wikipedia.org/wiki/Guava"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Muchas aves comen sus frutos y dispersan las semillas en sus excrementos.",
+    "texto_en": "Many birds eat its fruit and disperse the seeds in their droppings.",
+    "fuente": "https://en.wikipedia.org/wiki/Guava"
+   },
+   "invasora": {
+    "veredicto": "ok",
+    "texto": "Sí: tiene ficha en la GISD como invasora en islas del Pacífico, Galápagos, Hawái y el sur de África.",
+    "texto_en": "Yes: the GISD lists it as invasive on Pacific islands, the Galápagos, Hawaii and southern Africa.",
+    "fuente": "https://www.iucngisd.org/gisd/speciesname/Psidium+guajava"
+   }
+  },
+  "28": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es el árbol nacional de El Salvador, donde se llama maquilishuat.",
+    "texto_en": "It is the national tree of El Salvador, where it is called maquilishuat.",
+    "fuente": "https://en.wikipedia.org/wiki/Tabebuia_rosea"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Probablemente la polinizan insectos, y sus flores reciben la visita de tangaras, colibríes y turpiales.",
+    "texto_en": "It is probably pollinated by insects, and its flowers are visited by tanagers, hummingbirds and orioles.",
+    "fuente": "https://en.wikipedia.org/wiki/Tabebuia_rosea"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "29": {
+   "dato_curioso": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "30": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "Su fruto se considera tóxico.",
+    "texto_en": "Its fruit is considered toxic.",
+    "fuente": "https://en.wikipedia.org/wiki/Clusia_rosea"
+   },
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Lo que se escribe sobre sus hojas queda marcado, de ahí su nombre en inglés 'autograph tree'.",
+    "texto_en": "Writing on its leaves leaves a lasting mark, hence its English name 'autograph tree'.",
+    "fuente": "https://en.wikipedia.org/wiki/Clusia_rosea"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Cuando el fruto se abre, aves y otros animales comen sus semillas.",
+    "texto_en": "When the fruit splits open, birds and other animals eat its seeds.",
+    "fuente": "https://en.wikipedia.org/wiki/Clusia_rosea"
+   },
+   "invasora": {
+    "veredicto": "corregir",
+    "texto": "No en su área nativa; es una invasora seria en Hawái y Sri Lanka.",
+    "texto_en": "Not in its native range; it is a serious invasive in Hawaii and Sri Lanka.",
+    "fuente": "https://en.wikipedia.org/wiki/Clusia_rosea"
+   }
+  },
+  "31": {
+   "toxicidad": {
+    "veredicto": "corregir",
+    "texto": "Es levemente tóxico para perros y gatos (irritación digestiva) y su savia puede irritar la piel.",
+    "texto_en": "It is mildly toxic to dogs and cats (digestive irritation), and its sap can irritate the skin.",
+    "fuente": "https://www.aspca.org/news/houseplant-safe-your-pets"
+   },
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Sus hojas tienen forma de violín o lira, de ahí los nombres 'lyrata' y 'pandurata'.",
+    "texto_en": "Its leaves are shaped like a fiddle or lyre, hence the names 'lyrata' and 'pandurata'.",
+    "fuente": "https://en.wikipedia.org/wiki/Ficus_lyrata"
+   },
+   "fauna_asociada": {
+    "veredicto": "corregir",
+    "texto": "Como todas las higueras, depende de avispas de los higos (Agaonidae) para ser polinizada.",
+    "texto_en": "Like all figs, it depends on fig wasps (Agaonidae) for pollination.",
+    "fuente": "https://en.wikipedia.org/wiki/Fig_wasp"
+   },
+   "invasora": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   }
+  },
+  "32": {
+   "toxicidad": {
+    "veredicto": "ok",
+    "texto": "Las semillas y las hojas jóvenes contienen pequeñas cantidades de glucósidos cianogénicos.",
+    "texto_en": "The seeds and young leaves contain small amounts of cyanogenic glycosides.",
+    "fuente": "https://en.wikipedia.org/wiki/Eriobotrya_japonica"
+   },
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Florece en otoño o comienzos del invierno, algo inusual entre los frutales.",
+    "texto_en": "It flowers in autumn or early winter, which is unusual among fruit trees.",
+    "fuente": "https://en.wikipedia.org/wiki/Eriobotrya_japonica"
+   },
+   "fauna_asociada": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "invasora": {
+    "veredicto": "corregir",
+    "texto": "Sí, localmente: según la GISD puede ser invasora en ambientes naturales de algunas islas del Pacífico y La Reunión.",
+    "texto_en": "Locally yes: according to the GISD it can be invasive in natural habitats on some Pacific islands and Réunion.",
+    "fuente": "https://www.iucngisd.org/gisd/speciesname/Eriobotrya+japonica"
+   }
+  }
+ },
+ "fauna": {
+  "Coragyps atratus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Como los demás buitres americanos carece de siringe, así que solo emite gruñidos y silbidos.",
+    "texto_en": "Like other New World vultures it lacks a syrinx, so it can only grunt and hiss.",
+    "fuente": "https://en.wikipedia.org/wiki/Black_vulture"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Gallinazo negro"
+   }
+  },
+  "Tyrannus melancholicus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Defiende su nido atacando a aves mucho más grandes, incluidas rapaces.",
+    "texto_en": "It defends its nest by attacking much larger birds, including raptors.",
+    "fuente": "https://en.wikipedia.org/wiki/Tropical_kingbird"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Sirirí común"
+   }
+  },
+  "Thraupis episcopus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Se alimenta sobre todo de frutas, pero también toma néctar e insectos.",
+    "texto_en": "It feeds mainly on fruit but also takes nectar and insects.",
+    "fuente": "https://en.wikipedia.org/wiki/Blue-grey_tanager"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Azulejo común"
+   }
+  },
+  "Zonotrichia capensis": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Su canto tiene dialectos locales que cambian de una región a otra.",
+    "texto_en": "Its song has local dialects that vary from region to region.",
+    "fuente": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Copetón"
+   }
+  },
+  "Vanellus chilensis": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Tiene espolones en el borde del ala que usa para defender el nido.",
+    "texto_en": "It has spurs on the bend of the wing that it uses to defend its nest.",
+    "fuente": "https://en.wikipedia.org/wiki/Southern_lapwing"
+   },
+   "nombre_comun_es": {
+    "veredicto": "corregir",
+    "texto": "Alcaraván o pellar"
+   }
+  },
+  "Pygochelidon cyanoleuca": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Caza insectos en vuelo rasante sobre el agua y los potreros.",
+    "texto_en": "It hunts insects in low flight over water and pastures.",
+    "fuente": "https://en.wikipedia.org/wiki/Blue-and-white_swallow"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Golondrina azul y blanca"
+   }
+  },
+  "Stilpnia vitriolina": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Su distribución se limita prácticamente a Colombia y Ecuador.",
+    "texto_en": "Its range is practically limited to Colombia and Ecuador.",
+    "fuente": "https://en.wikipedia.org/wiki/Scrub_tanager"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Tangara rastrojera"
+   }
+  },
+  "Thraupis palmarum": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Come gran variedad de frutos pequeños y también toma néctar, pétalos e insectos.",
+    "texto_en": "It eats a wide variety of small fruits and also takes nectar, petals and insects.",
+    "fuente": "https://en.wikipedia.org/wiki/Palm_tanager"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Azulejo palmero"
+   }
+  },
+  "Rupornis magnirostris": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "A menudo es la rapaz más común de su área y caza insectos, lagartijas y pequeños mamíferos desde perchas.",
+    "texto_en": "It is often the most common raptor in its range and hunts insects, lizards and small mammals from perches.",
+    "fuente": "https://en.wikipedia.org/wiki/Roadside_hawk"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Gavilán caminero"
+   }
+  },
+  "Ortalis columbiana": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es endémica de Colombia.",
+    "texto_en": "It is endemic to Colombia.",
+    "fuente": "https://en.wikipedia.org/wiki/Colombian_chachalaca"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Guacharaca colombiana"
+   }
+  },
+  "Coereba flaveola": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Perfora la base de las flores para 'robar' néctar sin polinizarlas.",
+    "texto_en": "It pierces the base of flowers to 'steal' nectar without pollinating them.",
+    "fuente": "https://en.wikipedia.org/wiki/Bananaquit"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mielero común"
+   }
+  },
+  "Ardea ibis": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Sigue al ganado para atrapar los insectos que este espanta al caminar.",
+    "texto_en": "It follows cattle to catch the insects they flush as they walk.",
+    "fuente": "https://en.wikipedia.org/wiki/Cattle_egret"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Garcita del ganado"
+   }
+  },
+  "Pitangus sulphuratus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Su nombre imita su canto y puede pescar pequeños peces en la orilla.",
+    "texto_en": "Its name imitates its call, and it can catch small fish at the water's edge.",
+    "fuente": "https://en.wikipedia.org/wiki/Great_kiskadee"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Bichofué"
+   }
+  },
+  "Ramphocelus flammigerus": {
+   "dato_curioso": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "nombre_comun_es": {
+    "veredicto": "corregir",
+    "texto": "Toche enjalmado o asoma candela"
+   }
+  },
+  "Sayornis nigricans": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Mueve la cola constantemente y construye su nido con barro.",
+    "texto_en": "It constantly wags its tail and builds its nest out of mud.",
+    "fuente": "https://en.wikipedia.org/wiki/Black_phoebe"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Atrapamoscas guardapuentes"
+   }
+  },
+  "Turdus ignobilis": {
+   "dato_curioso": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mirla ollera"
+   }
+  },
+  "Amazilia tzacatl": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es muy territorial y espanta a otros colibríes de sus flores.",
+    "texto_en": "It is very territorial and chases other hummingbirds away from its flowers.",
+    "fuente": "https://en.wikipedia.org/wiki/Rufous-tailed_hummingbird"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Colibrí colirrufo"
+   }
+  },
+  "Turdus fuscater": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es el miembro más grande del género Turdus y el tordo más grande de Sudamérica.",
+    "texto_en": "It is the largest member of the genus Turdus and the largest thrush in South America.",
+    "fuente": "https://en.wikipedia.org/wiki/Great_thrush"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mirla patiamarilla"
+   }
+  },
+  "Momotus aequatorialis": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Balancea su larga cola como un péndulo cuando está alerta.",
+    "texto_en": "It swings its long tail like a pendulum when alert.",
+    "fuente": "https://en.wikipedia.org/wiki/Motmot"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Barranquero andino"
+   }
+  },
+  "Setophaga fusca": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es migrante boreal: llega de Norteamérica aproximadamente entre septiembre y abril.",
+    "texto_en": "It is a boreal migrant, arriving from North America roughly between September and April.",
+    "fuente": "https://en.wikipedia.org/wiki/Blackburnian_warbler"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Reinita gorjinaranja"
+   }
+  },
+  "Saucerottia saucerottei": {
+   "dato_curioso": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Colibrí de vientre acerado"
+   }
+  },
+  "Melanerpes formicivorus": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Vive en grupos familiares; muchas poblaciones guardan bellotas en árboles 'granero', aunque algunas poblaciones tropicales no almacenan alimento.",
+    "texto_en": "It lives in family groups; many populations store acorns in 'granary' trees, although some tropical populations do not store food at all.",
+    "fuente": "https://en.wikipedia.org/wiki/Acorn_woodpecker"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Carpintero de los robles"
+   }
+  },
+  "Ardea alba": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Pesca inmóvil en la orilla y lanza el cuello como un resorte.",
+    "texto_en": "It fishes standing still at the water's edge and strikes with its neck like a spring.",
+    "fuente": "https://en.wikipedia.org/wiki/Great_egret"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Garza real"
+   }
+  },
+  "Megaceryle torquata": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es el martín pescador más grande de América.",
+    "texto_en": "It is the largest kingfisher in the Americas.",
+    "fuente": "https://ebird.org/species/rinkin1"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Martín pescador grande"
+   }
+  },
+  "Uranomitra franciae": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Su pecho blanco brillante lo distingue de los demás colibríes del jardín.",
+    "texto_en": "Its bright white breast sets it apart from the garden's other hummingbirds.",
+    "fuente": "https://en.wikipedia.org/wiki/Andean_emerald"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Esmeralda andina"
+   }
+  },
+  "Psarocolius decumanus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Cuelga nidos tejidos en forma de bolsa, en colonias, de árboles altos.",
+    "texto_en": "It hangs woven, bag-shaped nests in colonies from tall trees.",
+    "fuente": "https://en.wikipedia.org/wiki/Crested_oropendola"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mochilero crestado"
+   }
+  },
+  "Nannopterum brasilianum": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Tras bucear abre las alas al sol para secarlas porque su plumaje no es totalmente impermeable.",
+    "texto_en": "After diving it spreads its wings in the sun to dry them, because its plumage is not fully waterproof.",
+    "fuente": "https://en.wikipedia.org/wiki/Neotropic_cormorant"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Cormorán neotropical (pato cuervo)"
+   }
+  },
+  "Pandion haliaetus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Puede girar un dedo hacia atrás para sujetar peces resbaladizos.",
+    "texto_en": "It can turn one toe backwards to grip slippery fish.",
+    "fuente": "https://en.wikipedia.org/wiki/Osprey"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Águila pescadora"
+   }
+  },
+  "Colibri coruscans": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Su canto es una serie incesante de notas metálicas que puede oírse durante largo rato.",
+    "texto_en": "Its song is an incessant series of metallic chips that can go on for a long time.",
+    "fuente": "https://en.wikipedia.org/wiki/Sparkling_violetear"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Chillón común (Colibrí chillón)"
+   }
+  },
+  "Hypopyrrhus pyrohypogaster": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es endémico de Colombia y el único miembro de su género.",
+    "texto_en": "It is endemic to Colombia and the only member of its genus.",
+    "fuente": "https://en.wikipedia.org/wiki/Red-bellied_grackle"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Cacique candela"
+   }
+  },
+  "Anthracothorax nigricollis": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es uno de los colibríes citados libando néctar del tulipán africano (Spathodea) en jardines neotropicales.",
+    "texto_en": "It is one of the hummingbirds reported feeding on African tulip tree (Spathodea) nectar in Neotropical gardens.",
+    "fuente": "https://en.wikipedia.org/wiki/Spathodea"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mango pechinegro"
+   }
+  },
+  "Icterus chrysater": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Teje un nido colgante en forma de bolsa.",
+    "texto_en": "It weaves a hanging, bag-shaped nest.",
+    "fuente": "https://en.wikipedia.org/wiki/Yellow-backed_oriole"
+   },
+   "nombre_comun_es": {
+    "veredicto": "corregir",
+    "texto": "Turpial montañero o toche"
+   }
+  },
+  "Forpus conspicillatus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "El macho tiene un anillo azul alrededor del ojo, como unas gafas.",
+    "texto_en": "The male has a blue ring around the eye, like spectacles.",
+    "fuente": "https://en.wikipedia.org/wiki/Spectacled_parrotlet"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Periquito de anteojos"
+   }
+  },
+  "Megascops choliba": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Es nocturno; su canto es un trino corto y ronroneante seguido de dos notas claras y acentuadas.",
+    "texto_en": "It is nocturnal; its song is a short purring trill followed by two clear, accented notes.",
+    "fuente": "https://en.wikipedia.org/wiki/Tropical_screech_owl"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Currucutú común"
+   }
+  },
+  "Notosciurus granatensis (= Sciurus granatensis)": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Abre nueces y semillas duras con sus incisivos de crecimiento continuo.",
+    "texto_en": "It opens nuts and hard seeds with its ever-growing incisors.",
+    "fuente": "https://en.wikipedia.org/wiki/Red-tailed_squirrel"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Ardilla de cola roja"
+   }
+  },
+  "Didelphis marsupialis": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es un marsupial: la hembra carga a las crías en una bolsa.",
+    "texto_en": "It is a marsupial: the female carries her young in a pouch.",
+    "fuente": "https://en.wikipedia.org/wiki/Common_opossum"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Zarigüeya común (chucha)"
+   }
+  },
+  "Carollia perspicillata": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Prefiere frutos de Piper y en épocas de escasez complementa con néctar y polen.",
+    "texto_en": "It prefers Piper fruits and supplements its diet with nectar and pollen when food is scarce.",
+    "fuente": "https://en.wikipedia.org/wiki/Seba%27s_short-tailed_bat"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Murciélago frutero de cola corta"
+   }
+  },
+  "Glossophaga commissarisi": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es un murciélago nectarívoro que se cierne frente a las flores como un colibrí.",
+    "texto_en": "It is a nectar-feeding bat that hovers in front of flowers like a hummingbird.",
+    "fuente": "https://en.wikipedia.org/wiki/Glossophaginae"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Murciélago lengüilargo"
+   }
+  },
+  "Saguinus leucopus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Es un primate endémico de Colombia, emparentado con el tití cabeciblanco.",
+    "texto_en": "It is a primate endemic to Colombia, related to the cotton-top tamarin.",
+    "fuente": "https://en.wikipedia.org/wiki/Silvery-brown_tamarin"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Tití gris (tití de manos blancas)"
+   }
+  },
+  "Cabassous centralis": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Su cola solo tiene placas delgadas y espaciadas, sin la armadura completa de otros armadillos.",
+    "texto_en": "Its tail has only thin, widely spaced plates, lacking the full armour of other armadillos.",
+    "fuente": "https://xenarthrans.org/?p=6262"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Armadillo coletrapo"
+   }
+  },
+  "Rhinella horribilis": {
+   "dato_curioso": {
+    "veredicto": "corregir",
+    "texto": "Hasta 2016 se consideraba parte del sapo de caña (Rhinella marina); hoy se reconoce como especie aparte.",
+    "texto_en": "Until 2016 it was considered part of the cane toad (Rhinella marina); it is now recognized as a separate species.",
+    "fuente": "https://en.wikipedia.org/wiki/Rhinella_horribilis"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Sapo común"
+   }
+  },
+  "Danaus plexippus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Sus larvas comen algodoncillo (Asclepias), que las hace tóxicas para los depredadores.",
+    "texto_en": "Its caterpillars eat milkweed (Asclepias), which makes them toxic to predators.",
+    "fuente": "https://en.wikipedia.org/wiki/Monarch_butterfly"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mariposa monarca"
+   }
+  },
+  "Anartia amathea": {
+   "dato_curioso": {
+    "veredicto": "eliminar",
+    "texto": "",
+    "texto_en": "",
+    "fuente": ""
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mariposa roja (Anartia)"
+   }
+  },
+  "Heliconius clysonymus": {
+   "dato_curioso": {
+    "veredicto": "ok",
+    "texto": "Las mariposas Heliconius comen polen, lo que les permite vivir varios meses.",
+    "texto_en": "Heliconius butterflies feed on pollen, which lets them live for several months.",
+    "fuente": "https://en.wikipedia.org/wiki/Heliconius"
+   },
+   "nombre_comun_es": {
+    "veredicto": "ok",
+    "texto": "Mariposa pasionaria (Heliconius)"
+   }
+  }
+ },
+ "interacciones": [
+  {
+   "indice": 0,
+   "veredicto": "ok",
+   "texto": "En jardines y parques neotropicales el néctar del tulipán africano es muy visitado por colibríes como el mango pechinegro, y sus flores abiertas retienen lluvia y rocío que atraen aves.",
+   "fuente": "https://en.wikipedia.org/wiki/Spathodea"
+  },
+  {
+   "indice": 1,
+   "veredicto": "corregir",
+   "texto": "La madera blanda del tulipán africano es usada para excavar nidos por aves que hacen huecos, como los barbudos.",
+   "fuente": "https://en.wikipedia.org/wiki/Spathodea"
+  },
+  {
+   "indice": 2,
+   "veredicto": "ok",
+   "texto": "El guayacán rosado probablemente lo polinizan insectos, pero sus flores son visitadas por tangaras, colibríes y turpiales.",
+   "fuente": "https://en.wikipedia.org/wiki/Tabebuia_rosea"
+  },
+  {
+   "indice": 3,
+   "veredicto": "corregir",
+   "texto": "Cuando el fruto de Clusia se abre, aves y otros animales comen sus semillas y las dispersan.",
+   "fuente": "https://en.wikipedia.org/wiki/Clusia_rosea"
+  },
+  {
+   "indice": 4,
+   "veredicto": "eliminar",
+   "texto": "",
+   "fuente": ""
+  },
+  {
+   "indice": 5,
+   "veredicto": "ok",
+   "texto": "Murciélago generalista: prefiere frutos de Piper, pero come gran variedad de frutos y complementa con néctar y polen, por lo que puede polinizar.",
+   "fuente": "https://en.wikipedia.org/wiki/Seba%27s_short-tailed_bat"
+  }
+ ],
+ "errores_detectados": [
+  "Mangifera indica: no es el árbol nacional de India (lo es de Bangladés); en India es la fruta nacional.",
+  "Anacardium excelsum: no se encontró fuente que relacione el caracolí con el nombre de Caracas; se eliminó esa parte.",
+  "Artocarpus altilis: el HMS Bounty (1789) fracasó por el motín; el traslado al Caribe lo logró Bligh en 1791-1793. Además 'látex blanco' no es una toxicidad.",
+  "Philodendron bipinnatifidum: la termogénesis ocurre durante los ~2 días de floración (unos 34 °C), no específicamente 'durante la noche'.",
+  "Syzygium malaccense: Wikipedia describe las flores en racimos en las puntas de las ramas; no se confirmó caulifloria. La interacción con aves (cafeteros) está marcada 'citation needed': eliminada.",
+  "Pachira aquatica: el 'árbol del dinero' trenzado de vivero suele ser Pachira glabra; la polinización por murciélagos es una inferencia, no observación.",
+  "Tabernaemontana: 'como la mayoría de las Apocynaceae' es una generalización; la variedad doble 'más cultivada' no es verificable.",
+  "Clusia rosea: el 'látex amarillo' no se confirmó; la fuente indica que el fruto es tóxico.",
+  "Melanerpes formicivorus: algunas poblaciones tropicales no almacenan bellotas; el dato era demasiado general para Colombia.",
+  "Thraupis palmarum: no se confirmó que se cuelgue boca abajo en las palmas.",
+  "Rupornis magnirostris: 'el gavilán más común del país' no verificable; la fuente dice 'a menudo la rapaz más común de su área'.",
+  "Cabassous centralis: la cola sí tiene placas, pero delgadas y espaciadas (no 'casi sin placas').",
+  "Colibri coruscans: la fuente indica que canta a menudo en vuelo; 'desde perchas expuestas durante horas' no está bien respaldado.",
+  "Rhinella horribilis: no se encontró fuente para 'acude a las luces del jardín'; se reemplazó por un dato taxonómico verificado.",
+  "Ramphocelus flammigerus: el nombre 'toche enjalmado' (también 'asoma candela') es correcto según Birds of Colombia; 'Tangara lomiamarilla' corresponde a la forma icteronotus. En Antioquia 'toche' a secas se usa para Icterus chrysater (turpial montañero), así que conviene no abreviar.",
+  "Vanellus chilensis: en Colombia se llama 'alcaraván' y también 'pellar'.",
+  "Ortalis columbiana: 'dispersa semillas grandes' y 'valles interandinos' no se verificaron; se conservó solo el endemismo.",
+  "Eriobotrya japonica: la GISD la cita como invasora solo en algunas islas del Pacífico y La Reunión; la fauna asociada (aves) no se confirmó.",
+  "Archontophoenix cunninghamiana y Psidium guajava: confirmadas en GISD como invasoras (Brasil/Nueva Zelanda; Pacífico, Galápagos, Hawái, sur de África).",
+  "Todas las etiquetas 'invasora: no' son afirmaciones de ausencia no verificables y se marcaron 'eliminar'.",
+  "Datos eliminados por no verificables: Turdus ignobilis, Saucerottia saucerottei, Anartia amathea, Ramphocelus flammigerus (formas en la zona), Syzygium paniculatum (seto); varias 'fauna_asociada' vacías o sin fuente (Mangifera, Citrus, Nerium, Tabernaemontana, Brunfelsia, Guarea, Aglaia, S. malaccense, Cedrela, Melaleuca, Ixora, Archontophoenix, S. paniculatum, Eriobotrya)."
+ ]
+}
