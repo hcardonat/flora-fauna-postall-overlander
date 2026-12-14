@@ -115,7 +115,7 @@ const I18N = {
   search:"Buscar por nombre común o científico…",all:"Todo",flora:"Plantas",fauna:"Animales",native:"Nativas",intro2:"Introducidas",tox:"⚠ Tóxicas",
   legend:"El número negro de cada planta es el mismo de la marca física en el árbol o arbusto: búscalo y escríbelo en el buscador. Etiquetas: «Confirmada en el predio» = aparece en el inventario de campo. «Esperable» = no se ha registrado aquí, pero hay registros documentados en la zona.",
   confirmed:"Confirmada en el predio",expected:"Esperable en la zona",nat:"Nativa de Colombia",intr:"Introducida",toxic:"Tóxica",invasive:"Invasora en otros países",endemic:"Endemismo",
-  fam:"Familia",origin:"Origen",habit:"Hábito",assoc:"Fauna asociada",where:"Dónde",when:"Cuándo",plants:"Plantas del predio",iucn:"UICN",written:"En el inventario figura como",mark:"Número de la marca en la planta",prob:"Especie probable: confirmar en campo",source:"Fuente",
+  fam:"Familia",origin:"Origen",habit:"Hábito",assoc:"Fauna asociada",where:"Dónde",when:"Cuándo",plants:"Plantas del predio",iucn:"UICN",written:"En el inventario figura como",recs:"Registros",recsV:n=>n+" en GBIF a menos de 13 km (eBird, iNaturalist, colecciones)",mark:"Número de la marca en la planta",prob:"Especie probable: confirmar en campo",source:"Fuente",
   s1:"plantas inventariadas",s2:"nativas de Colombia",s3:"animales esperables",s4:"plantas tóxicas",
   shown:n=>n+" fichas",none:"Nada coincide con la búsqueda.",
   interH:"Quién come de quién",interP:"Relaciones documentadas entre plantas del predio y la fauna.",
@@ -127,7 +127,7 @@ const I18N = {
   search:"Search by common or scientific name…",all:"All",flora:"Plants",fauna:"Animals",native:"Native",intro2:"Introduced",tox:"⚠ Toxic",
   legend:"The black number on each plant matches the physical tag on the tree or shrub: type it in the search box. Labels: “Confirmed on site” = listed in the field inventory. “Expected” = not yet recorded here, but documented in the area.",
   confirmed:"Confirmed on site",expected:"Expected in the area",nat:"Native to Colombia",intr:"Introduced",toxic:"Toxic",invasive:"Invasive elsewhere",endemic:"Endemic",
-  fam:"Family",origin:"Origin",habit:"Habit",assoc:"Associated wildlife",where:"Where",when:"When",plants:"Plants on site",iucn:"IUCN",written:"Inventory lists it as",mark:"Number on the plant's tag",prob:"Probable species: confirm in the field",source:"Source",
+  fam:"Family",origin:"Origin",habit:"Habit",assoc:"Associated wildlife",where:"Where",when:"When",plants:"Plants on site",iucn:"IUCN",written:"Inventory lists it as",recs:"Records",recsV:n=>n+" in GBIF within 13 km (eBird, iNaturalist, collections)",mark:"Number on the plant's tag",prob:"Probable species: confirm in the field",source:"Source",
   s1:"plants inventoried",s2:"native to Colombia",s3:"expected animals",s4:"toxic plants",
   shown:n=>n+" entries",none:"Nothing matches your search.",
   interH:"Who feeds on whom",interP:"Documented links between plants on the property and wildlife.",
@@ -160,10 +160,10 @@ function card(i){
   let d="<dl>";
   const row=(k,v)=>{if(has(v)) d+=`<dt>${T(k)}</dt><dd>${esc(v)}</dd>`};
   if(i.kind==="flora"){row("fam",i.fam);row("origin",i.origin);row("habit",i.habit);row("assoc",L("assoc"));if(isTox(i))row("toxic",L("tox"));if(isInv(i))row("invasive",i.inv);row("iucn",i.iucn);}
-  else{row("where",i.where);row("when",i.when);row("plants",i.plants);if(has(i.endemic))row("endemic",i.endemic);}
+  else{row("where",i.where);row("when",i.when);row("plants",i.plants);if(i.recs)row("recs",T("recsV")(i.recs));if(has(i.endemic))row("endemic",i.endemic);}
   d+="</dl>";
   const syn=has(i.syn)?`<div class="syn">${T("written")}: <i>${esc(i.syn)}</i></div>`:"";
-  const src=has(i.src)?String(i.src).split(/[,\s]+/).filter(u=>/^https?:/.test(u)).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").slice(0,60))}</a>`).join(" · "):"";
+  const src=has(i.src)?String(i.src).split(/\s+\|\s+|\s+/).filter(u=>/^https?:/.test(u)).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").slice(0,60))}</a>`).join(" · "):"";
   const tagN=i.kind==="flora"?`<span class="num" title="${T("mark")}">${i.n?"N.º "+i.n:"s/n"}</span>`:"";
   return `<article class="card"><h3>${ic}${tagN}<span>${esc(name)}${alt?` <small class="sci" style="font-style:normal">· ${esc(alt)}</small>`:""}</span></h3><div class="sci">${esc(i.sci)}</div>${syn}${t}${has(i.fact)?`<p class="fact">${esc(L("fact"))}</p>`:""}${d}${src?`<div class="src">${T("source")}: ${src}</div>`:""}</article>`;
 }

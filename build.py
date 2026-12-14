@@ -36,8 +36,13 @@ def reviewed(section, key, field, original):
         return (r.get("texto") or "").strip(), (r.get("texto_en") or "").strip()
     return clean(original), ""
 
+# Enlaces directos verificados en POWO (14-dic-2026) en lugar de búsquedas
+POWO_FIX = {13: "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77306988-1",
+            20: "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:517988-1"}
+
 items = []
 for f in flora:
+    if f.get("n") in POWO_FIX: f["fuente_url"] = POWO_FIX[f["n"]]
     n = f.get("n")
     estatus = str(f.get("estatus_colombia") or "").lower()
     tox, tox_en = reviewed("flora", n, "toxicidad", f.get("toxicidad"))
@@ -60,6 +65,10 @@ for f in flora:
         "src": clean(f.get("fuente_url")), "probable": "probable" in str(f.get("confianza","")).lower(),
     })
 
+def gbif_species(u):
+    m = re.search(r"taxon_?[kK]ey=(\d+)", u or "")
+    return f"https://www.gbif.org/species/{m.group(1)}" if m else clean(u)
+
 for a in fauna:
     sci = a.get("nombre_cientifico", "")
     fact, fact_en = reviewed("fauna", sci, "dato_curioso", a.get("dato_curioso"))
@@ -70,7 +79,10 @@ for a in fauna:
         "common": clean(common), "common_en": clean(a.get("nombre_comun_en")), "sci": clean(sci),
         "where": clean(a.get("donde_verla")), "when": clean(a.get("mejor_hora")),
         "plants": clean(a.get("plantas_del_predio_que_usa")), "fact": fact, "fact_en": fact_en,
-        "endemic": clean(a.get("endemismo")), "src": clean(a.get("fuente_url")),
+        "endemic": clean(a.get("endemismo")),
+        # El enlace de búsqueda filtrada de GBIF abre vacío en su web: se enlaza la ficha de especie
+        "src": gbif_species(a.get("fuente_url", "")),
+        "recs": (re.search(r"(\d+)\s+registros", a.get("evidencia", "")) or [None, ""])[1],
     })
 
 inter_out = []
